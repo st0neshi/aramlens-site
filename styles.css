@@ -65,6 +65,11 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; font-weight: 670; }
 .footer { padding-block: 36px; color: var(--muted); font-size: .79rem; }
 .footer-top { justify-content: space-between; gap: 1rem; margin-bottom: 16px; color: var(--ink); }
 .footer p { max-width: 110ch; margin-top: 8px; }
+.policy { max-width: 760px; padding-block: 56px; }
+.policy h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
+.policy h2 { font-size: 1.6rem; margin-top: 2rem; }
+.policy h3 { margin-top: 1.4rem; }
+.policy p { margin-top: .75rem; }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; gap: 30px; }
   .hero h1 { font-size: clamp(3.1rem, 8.4vw, 5rem); }
